@@ -1,0 +1,10 @@
+pyjwt
+flask
+requests
+google
+protobuf
+psutil
+pycryptodome
+httpx
+urllib3
+protobuf-decoder
